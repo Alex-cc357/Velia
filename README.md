@@ -46,6 +46,18 @@ Guarda tus fotos y videos en una bóveda cifrada en tu teléfono. Organiza álbu
 Antes de publicar el APK, estamos revisando el orden de los álbumes, el tamaño de la cuadrícula y la restauración de respaldos en Android.
 
 [Comparte una idea o reporta un problema](https://github.com/Alex-cc357/Velia/issues/new/choose) · Los reportes son públicos. Omite archivos personales, contraseñas y códigos de recuperación.
+## 💚 Apoya el desarrollo independiente
+
+Velia nace de mi pasión por la tecnología, el diseño y la libertad de usar software sin depender de servicios externos. Creo aplicaciones que puedes personalizar, que funcionan sin conexión y que respetan tu privacidad.
+
+**Velia es completamente gratis.** Las aportaciones son voluntarias. Todas las funciones están disponibles para todos, aporten o no.
+
+Si disfrutas usando Velia, tu apoyo me permite dedicar más tiempo a mejorar su rendimiento, corregir errores y crear nuevas herramientas. Compartir tu experiencia también ayuda.
+
+Gracias por formar parte de este proyecto.
+
+*Alex Casarrubias Centeno · Alex Rye*
+
 
 ---
 

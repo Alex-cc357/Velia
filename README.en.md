@@ -46,6 +46,18 @@ Keep photos and videos in an encrypted vault on your device. Browse albums, mark
 We’re testing album sorting, grid sizes and restoration on Android before the first public build.
 
 [Share an idea or report a problem](https://github.com/Alex-cc357/Velia/issues/new/choose) · Issues are public. Leave out personal files, passwords and recovery codes.
+## 💚 Support independent software
+
+Velia grew out of my love of technology, design and the freedom to use software offline. I build apps you can customize, with respect for your privacy.
+
+**Velia is completely free.** Contributions are voluntary. Every feature is available to everyone, whether or not you contribute.
+
+If you enjoy using Velia, your support gives me more time to improve performance, fix bugs and build new tools. Sharing feedback helps too.
+
+Thank you for being part of this project.
+
+*Alex Casarrubias Centeno · Alex Rye*
+
 
 ---
 
