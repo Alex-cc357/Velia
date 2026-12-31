@@ -2,6 +2,8 @@
 
 <p align="center"><a href="README.md">Español</a> · <strong>English</strong></p>
 
+<p align="center"><a href="https://ko-fi.com/alexrye"><img height="40" alt="Buy me a coffee · Ko-fi" src="https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-B3F653?style=for-the-badge&amp;logo=kofi&amp;logoColor=FF5E5B&amp;labelColor=161D29"></a></p>
+
 # Velia · A private gallery for Android
 
 Keep photos and videos in an encrypted vault on your device. Browse albums, mark favorites and play videos offline, without uploading your collection to the cloud.
@@ -47,6 +49,8 @@ We’re testing album sorting, grid sizes and restoration on Android before the 
 
 [Share an idea or report a problem](https://github.com/Alex-cc357/Velia/issues/new/choose) · Issues are public. Leave out personal files, passwords and recovery codes.
 ## 💚 Support independent software
+
+<p align="center"><a href="https://ko-fi.com/alexrye"><img height="40" alt="Buy me a coffee · Ko-fi" src="https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-B3F653?style=for-the-badge&amp;logo=kofi&amp;logoColor=FF5E5B&amp;labelColor=161D29"></a></p>
 
 Velia grew out of my love of technology, design and the freedom to use software offline. I build apps you can customize, with respect for your privacy.
 
