@@ -2,6 +2,8 @@
 
 <p align="center"><strong>Español</strong> · <a href="README.en.md">English</a></p>
 
+<p align="center"><a href="https://ko-fi.com/alexrye"><img height="40" alt="Invítame un café · Ko-fi" src="https://img.shields.io/badge/Ko--fi-Inv%C3%ADtame_un_caf%C3%A9-B3F653?style=for-the-badge&amp;logo=kofi&amp;logoColor=FF5E5B&amp;labelColor=161D29"></a></p>
+
 # Velia · Galería privada para Android
 
 Guarda tus fotos y videos en una bóveda cifrada en tu teléfono. Organiza álbumes, marca favoritos y reproduce videos sin conexión y sin subir tu colección a la nube.
@@ -47,6 +49,8 @@ Antes de publicar el APK, estamos revisando el orden de los álbumes, el tamaño
 
 [Comparte una idea o reporta un problema](https://github.com/Alex-cc357/Velia/issues/new/choose) · Los reportes son públicos. Omite archivos personales, contraseñas y códigos de recuperación.
 ## 💚 Apoya el desarrollo independiente
+
+<p align="center"><a href="https://ko-fi.com/alexrye"><img height="40" alt="Invítame un café · Ko-fi" src="https://img.shields.io/badge/Ko--fi-Inv%C3%ADtame_un_caf%C3%A9-B3F653?style=for-the-badge&amp;logo=kofi&amp;logoColor=FF5E5B&amp;labelColor=161D29"></a></p>
 
 Velia nace de mi pasión por la tecnología, el diseño y la libertad de usar software sin depender de servicios externos. Creo aplicaciones que puedes personalizar, que funcionan sin conexión y que respetan tu privacidad.
 
